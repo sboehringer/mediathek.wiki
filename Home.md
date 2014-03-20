@@ -2,11 +2,11 @@ Welcome to the mediathek wiki!
 
 # Managing your Videolibrary
 
-Download destination can be configured by the config file "~/MyLibrary/Configs/mediathek.cfg"
+Download destination can be configured by the config file `~/MyLibrary/Configs/mediathek.cfg` (in Property-List format) as follows:
 --
-> {
->         videolibrary = /home/pingu/Videos/Mediathek;
-> }
+`{`
+`         videolibrary = /home/pingu/Videos/Mediathek;`
+`}`
 --
 (without the dashes) you can configure where to save the files.
 Using
