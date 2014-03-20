@@ -6,7 +6,7 @@ Download destination can be configured by the config file {{{~/MyLibrary/Configs
 
 {{{
 {
-         videolibrary = /home/pingu/Videos/Mediathek;`
+         videolibrary = /home/user/Videos/Mediathek;
 }
 }}}
 
