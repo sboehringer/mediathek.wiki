@@ -1,8 +1,8 @@
 Welcome to the mediathek wiki!
 
-# Managing your Videolibrary
+* Managing your Videolibrary
 
-Download destination can be configured by the config file `~/MyLibrary/Configs/mediathek.cfg` (in Property-List format) as follows:
+Download destination can be configured by the config file ~/MyLibrary/Configs/mediathek.cfg (in Property-List format) as follows:
 
 {{{
 {
@@ -15,7 +15,7 @@ Using
 mediathek-worker.pl --updatesearch 1 --destination somedir
 on an existing search or adding --destination to --autfetch puts downloaded files into that subfolder in the videolibrary.
 
-# Troubleshooting
+* Troubleshooting
 
 This package has not been packaged yet and you are responsible for intstalling software dependencies. The installation has been tested on the following distributions.
 
