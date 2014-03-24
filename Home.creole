@@ -12,6 +12,27 @@ Download destination can be configured by the config file {{{~/MyLibrary/Configs
 
 Using {{{mediathek-worker.pl --updatesearch 1 --destination somedir}}} on an existing search or adding {{{--destination somedir}}} to {{{--autfetch}}} puts downloaded files into that subfolder of the videolibrary.
 
+= Output table formatting
+
+Information for title searches and/or autofetch entries is present in tables. Information presented there can be configured in the configuration file like so:
+
+{{{
+{
+	videolibrary = /home/user/Videos/Mediathek;
+	itemTableFormatting = {
+		parameters = { width = 90; };
+		columns = {
+			channel = { width = -7; format = "%*s"; };
+			date = { width = 19; format = "%*s"; };
+			title = { width = -50; format = "%*s"; };
+			topic = { width = -20; format = "%*s"; };
+		};
+		print = (channel, date, title, topic);
+	};
+}
+}}}
+The above entry will also display the topic field (not done by default) and expands to a wider table of 90 columns (79 default).
+
 = Troubleshooting
 
 This package has not been packaged yet and you are responsible for intstalling software dependencies. The installation has been tested on the following distributions.
