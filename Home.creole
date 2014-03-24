@@ -1,5 +1,9 @@
 Welcome to the mediathek wiki!
 
+= General options
+
+{{{mediathek-worker.pl}}} uses a configuration file to modify its behavior. By default the location is {{{~/MyLibrary/Configs/mediathek.cfg}}}. The command line options {{{--config path}}} allows to specify an alternative location.
+
 = Managing your Videolibrary
 
 Download destination can be configured by the config file {{{~/MyLibrary/Configs/mediathek.cfg}}} (in Property-List format) as follows:
@@ -29,9 +33,17 @@ Information for title searches and/or autofetch entries is present in tables. In
 		};
 		print = (channel, date, title, topic);
 	};
+	searchTableFormatting = {
+		parameters = { width = 90; };
+		columns = {
+			id = { width = 4; format = "%*s"; };
+			expression = { width = -50; format = "%*s" };
+			destination = { width = -20; format = "%*s" };
+		};
+		print = ( id, expression, destination );	};
 }
 }}}
-The above entry will also display the topic field (not done by default) and expands to a wider table of 90 columns (79 default).
+The above entry will also display the topic field (not done by default) for item search and expands to a wider table of 90 columns (79 default) for both item search and table of active searches.
 
 = Troubleshooting
 
