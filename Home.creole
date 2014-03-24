@@ -40,7 +40,8 @@ Information for title searches and/or autofetch entries is present in tables. In
 			expression = { width = -50; format = "%*s" };
 			destination = { width = -20; format = "%*s" };
 		};
-		print = ( id, expression, destination );	};
+		print = ( id, expression, destination );
+	};
 }
 }}}
 The above entry will also display the topic field (not done by default) for item search and expands to a wider table of 90 columns (79 default) for both item search and table of active searches.
