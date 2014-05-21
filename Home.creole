@@ -56,4 +56,4 @@ This package has not been packaged yet and you are responsible for intstalling s
 = Suggested Features
 
 * Filter on duration
-* table output formatting configurable
+* table output formatting configurable (done 3/2014)
