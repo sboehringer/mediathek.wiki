@@ -48,10 +48,12 @@ The above entry will also display the topic field (not done by default) for item
 
 = Troubleshooting
 
-This package has not been packaged yet and you are responsible for intstalling software dependencies. The installation has been tested on the following distributions.
+This package has not been packaged yet and you are responsible for installing software dependencies. The installation has been tested on the following distributions.
 
 * Raspbian (as of 2014/04)
-* Opensuse 12.3, 13.1
+* Opensuse 12.3, 13.1, 13.2
+
+Please open a bug if you want help.
 
 = Suggested Features
 
