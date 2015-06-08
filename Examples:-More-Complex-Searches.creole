@@ -2,5 +2,5 @@
 
 ==== Negation
 ```
-mediathek-worker.pl --search 'channel:ARD;topic:%Tatort%;title:!%Hörfassung'
+mediathek-worker.pl --search 'channel:ARD;topic:%Tatort%;title:!%H%rfassung'
 ```
