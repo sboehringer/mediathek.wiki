@@ -1,4 +1,4 @@
-Welcome to the mediathek wiki!
+Welcome to the mediathek wiki! Get help on:
 
 * [[Program options|Options]]
 * [[Configuration|Configuration file]]
