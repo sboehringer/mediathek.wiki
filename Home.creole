@@ -1,6 +1,6 @@
 Welcome to the mediathek wiki!
 
-* [[Options|Program options]]
+* [[Program options|Options]]
 
 = Troubleshooting
 
