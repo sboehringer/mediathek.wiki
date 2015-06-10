@@ -1,5 +1,6 @@
 Welcome to the mediathek wiki!
 
+* [[Options|Program options]]
 
 = Troubleshooting
 
@@ -7,10 +8,11 @@ This package has not been packaged yet and you are responsible for installing so
 
 * Raspbian (as of 2014/04)
 * Opensuse 12.3, 13.1, 13.2
-
-Please open a bug if you want help.
+* Please open a bug if you want help.
 
 = Suggested Features
 
 * Filter on duration
 * table output formatting configurable (done 3/2014)
+* Please open a bug for feature requests
+
