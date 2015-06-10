@@ -1,6 +1,9 @@
 Welcome to the mediathek wiki!
 
 * [[Program options|Options]]
+* [[Configuration|Configuration file]]
+* [[Searching|Examples: Searches]]
+* [[Enriching file names|Examples: urlextract]]
 
 = Troubleshooting
 
