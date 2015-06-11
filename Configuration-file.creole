@@ -17,27 +17,102 @@ Using {{{mediathek-worker.pl --updatesearch 1 --destination somedir}}} on an exi
 Information for title searches and/or autofetch entries is present in tables. Information presented there can be configured in the configuration file like so:
 
 {{{
-{
-	videolibrary = /home/user/Videos/Mediathek;
 	itemTableFormatting = {
-		parameters = { width = 90; };
-		columns = {
-			channel = { width = -7; format = "%*s"; };
-			date = { width = 19; format = "%*s"; };
-			title = { width = -50; format = "%*s"; };
-			topic = { width = -20; format = "%*s"; };
+		default = {
+			parameters = { width = 79; };
+			columns = {
+				channel = { width = -7; format = "%*s"; };
+				date = { width = 19; format = "%*s"; };
+				title = { width = -50; format = "%*s"; };
+				topic = { width = -20; format = "%*s"; };
+			};
+			print = ( channel, date, title );
 		};
-		print = (channel, date, title, topic);
+		wide = {
+			parameters = { width = 79; };
+			columns = {
+				channel = { width = -7; format = "%*s"; };
+				date = { width = 19; format = "%*s"; };
+				title = { width = -50; format = "%*s"; };
+				topic = { width = -20; format = "%*s"; };
+				homepage =  { width = -30; format = "%*s" };
+			};
+			print = ( channel, date, title, homepage );
+		}
 	};
 	searchTableFormatting = {
-		parameters = { width = 90; };
-		columns = {
-			id = { width = 4; format = "%*s"; };
-			expression = { width = -50; format = "%*s" };
-			destination = { width = -20; format = "%*s" };
+		default = {
+			parameters = { width = 95; };
+			columns = {
+				id = { width = 4; format = "%*s"; };
+				expression = { width = -40; format = "%*s" };
+				destination = { width = -15; format = "%*s" };
+			};
+			print = ( id, expression, destination );
 		};
-		print = ( id, expression, destination );
+		xpath = {
+			parameters = { width = 95; };
+			columns = {
+				id = { width = 4; format = "%*s"; };
+				expression = { width = -40; format = "%*s" };
+				destination = { width = -15; format = "%*s" };
+				xpath = { width = -20; format = "%*s" };
+			};
+			print = ( id, expression, destination, xpath );
+		};
 	};
-}
 }}}
 The above entry will also display the topic field (not done by default) for item search and expands to a wider table of 90 columns (79 default) for both item search and table of active searches.
+
+= Complete example
+
+{{{
+{
+	videolibrary = /home/user/Videos/Mediathek;	/* change or delete */
+	itemTableFormatting = {
+		default = {
+			parameters = { width = 79; };
+			columns = {
+				channel = { width = -7; format = "%*s"; };
+				date = { width = 19; format = "%*s"; };
+				title = { width = -50; format = "%*s"; };
+				topic = { width = -20; format = "%*s"; };
+			};
+			print = ( channel, date, title );
+		};
+		wide = {
+			parameters = { width = 79; };
+			columns = {
+				channel = { width = -7; format = "%*s"; };
+				date = { width = 19; format = "%*s"; };
+				title = { width = -50; format = "%*s"; };
+				topic = { width = -20; format = "%*s"; };
+				homepage =  { width = -30; format = "%*s" };
+			};
+			print = ( channel, date, title, homepage );
+		}
+	};
+	searchTableFormatting = {
+		default = {
+			parameters = { width = 95; };
+			columns = {
+				id = { width = 4; format = "%*s"; };
+				expression = { width = -40; format = "%*s" };
+				destination = { width = -15; format = "%*s" };
+			};
+			print = ( id, expression, destination );
+		};
+		xpath = {
+			parameters = { width = 95; };
+			columns = {
+				id = { width = 4; format = "%*s"; };
+				expression = { width = -40; format = "%*s" };
+				destination = { width = -15; format = "%*s" };
+				xpath = { width = -20; format = "%*s" };
+			};
+			print = ( id, expression, destination, xpath );
+		};
+	};
+	tidy-inline-tags = (section,pagemap,dataobject,attribute);
+}
+}}}
