@@ -6,4 +6,4 @@ The following options are available to `mediathek-worker.pl`
 
 # Table formatting: `--itemTable format`
 
-When searching `--search` information about channel, date and title is displayed in a 80 column format. To change column width and/or display different columns, new formats can be defined in the [configuration file](Configurate File#table formatting). Such a format can be selected with `--itemTable format` for format name `format`.
+When searching `--search` information about channel, date and title is displayed in a 80 column format. To change column width and/or display different columns, new formats can be defined in the [configuration file](Configuration File#table formatting). Such a format can be selected with `--itemTable format` for format name `format`.
