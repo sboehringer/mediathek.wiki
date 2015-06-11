@@ -17,6 +17,7 @@ Using {{{mediathek-worker.pl --updatesearch 1 --destination somedir}}} on an exi
 Information for title searches and/or autofetch entries is present in tables. Information presented there can be configured in the configuration file like so:
 
 {{{
+{
 	itemTableFormatting = {
 		default = {
 			parameters = { width = 79; };
@@ -61,6 +62,7 @@ Information for title searches and/or autofetch entries is present in tables. In
 			print = ( id, expression, destination, xpath );
 		};
 	};
+}
 }}}
 The above entry will also display the topic field (not done by default) for item search and expands to a wider table of 90 columns (79 default) for both item search and table of active searches.
 
