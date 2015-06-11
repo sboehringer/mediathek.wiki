@@ -2,7 +2,7 @@ Some options can be permanently configured in the configuration file.
 
 = Managing your Videolibrary
 
-Download destination can be configured by the config file {{{~/MyLibrary/Configs/mediathek.cfg}}} (in [[http://en.wikipedia.org/wiki/Property_list|Property-List format]]) as follows:
+Download destination can be configured by the config file {{{~/MyLibrary/Configs/mediathek.cfg}}} (in [[Property-List format|http://en.wikipedia.org/wiki/Property_list]]) as follows:
 
 {{{
 {
