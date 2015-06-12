@@ -75,6 +75,13 @@ The above entry will also display the topic field (not done by default) for item
 }
 }}}
 
+= Tidy
+{{{
+{
+	tidy-inline-tags = (section,pagemap,dataobject,attribute);
+}
+}}}
+
 = Complete example
 
 {{{
