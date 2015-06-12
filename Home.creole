@@ -15,7 +15,7 @@ This package has not been packaged yet and you are responsible for installing so
 
 = Suggested Features
 
-* Filter on duration
-* table output formatting configurable (done 3/2014)
+* table output formatting configurable (implemented 3/2014)
+* Filter on duration (implemented 6/2015)
 * Please open a bug for feature requests
 
