@@ -11,7 +11,7 @@ This package has not been packaged yet and you are responsible for installing so
 
 * Raspbian (as of 2014/04, 2015/04)
 * Opensuse 12.3, 13.1, 13.2
-* Please open a bug if you want help.
+* Please open a bug if you need help
 
 = Suggested Features
 
