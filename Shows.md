@@ -10,3 +10,15 @@ Get both German and French version, get title from show homepage.
 ```
 ./mediathek-worker.pl --addsearch 'channel:ARTE%;title:360%;time:12:25:00' --destination Geo --urlextract '//w:h2[@class="text-thin mb-20"]'
 ```
+
+### Sandmännchen
+
+```
+./mediathek-worker.pl --addsearch 'channel:ARD;title:%Sandm%nnchen%;time:17:55:00' --destination Sandmännchen
+```
+
+### Tatort
+
+```
+./mediathek-worker.pl --addsearch 'channel:ARD;topic:%Tatort%;title:!%Hörfassung%;duration:>45' --destination Tatort
+```
