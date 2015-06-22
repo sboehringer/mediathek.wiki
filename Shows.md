@@ -1,3 +1,5 @@
+Prepared searches working as of June 2015.
+
 ### Sendung mit der Maus
 
 ```
