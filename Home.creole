@@ -4,6 +4,7 @@ Welcome to the mediathek wiki! Get help on:
 * [[Configuration|Configuration file]]
 * [[Searching|Examples: Searches]]
 * [[Enriching file names|Examples: urlextract]]
+* [[Shows|Prepared searches]]
 
 = Troubleshooting
 
