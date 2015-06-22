@@ -3,3 +3,10 @@
 ```
 ./mediathek-worker.pl --addsearch 'channel:ARD%;topic:%Maus%;title:!%Gebärdensprache%;duration:>10' --destination 'Sendung mit der Maus'
 ```
+
+### GEO 360
+Get both German and French version, get title from show homepage.
+
+```
+./mediathek-worker.pl --addsearch 'channel:ARTE%;title:360%;time:12:25:00' --destination Geo --urlextract '//w:h2[@class="text-thin mb-20"]'
+```
