@@ -1,29 +1,25 @@
 # Raspberry Pi installation
 
+It is recommended that you create a new user for this project. If you have logged into a shell for the user under which this project is to run you can copy-paste all code boxes below and the program should run.
+
 ## Install dependencies
 
 - Dependencies
   + sqlite
-	sudo aptitude install sqlite3 libclass-dbi-sqlite-perl
   + bzip2
-	sudo aptitude install bzip2
   + xmlstarlet
-	sudo aptitude install xmlstarlet
   + flvstreamer
-	sudo aptitude install flvstreamer
   + mplayer
-	sudo aptitude install mplayer
   + Perl DBIx
-	sudo aptitude install libdbi-perl libdbix-class-schema-loader-perl
   + Perl Moose
-	sudo aptitude install libmoosex-nonmoose-perl libmoosex-declare-perl libmoosex-markasmethods-perl libposix-strptime-perl libdata-dump-perl
 
-In one go:
-	sudo aptitude install sqlite3 libclass-dbi-sqlite-perl bzip2 xmlstarlet flvstreamer libdbi-perl libdbix-class-schema-loader-perl libmoosex-nonmoose-perl libmoosex-declare-perl libmoosex-markasmethods-perl libposix-strptime-perl libdata-dump-perl mplayer
+```
+sudo aptitude install sqlite3 libclass-dbi-sqlite-perl bzip2 xmlstarlet flvstreamer libdbi-perl libdbix-class-schema-loader-perl libmoosex-nonmoose-perl libmoosex-declare-perl libmoosex-markasmethods-perl libposix-strptime-perl libdata-dump-perl mplayer
+```
 
 ## Install mediathek project
 
-Get the latest stable version (this assumes you install into directory `~/src`; otherwise adapt pathes below). It is recommended that you create a new user for this project.
+Get the latest stable version (this assumes you install into directory `~/src`; otherwise adapt pathes below).
 ```
 cd ~/src ; wget -qO- https://github.com/sboehringer/mediathek/archive/v1_0.tar.gz | tar xzf - ; mv mediathek-1_0 mediathek
 ```
