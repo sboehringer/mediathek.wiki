@@ -15,6 +15,11 @@ It is recommended that you create a new user for this project. If you have logge
 
 ```
 sudo aptitude install sqlite3 libclass-dbi-sqlite-perl bzip2 xmlstarlet flvstreamer libdbi-perl libdbix-class-schema-loader-perl libmoosex-nonmoose-perl libmoosex-declare-perl libmoosex-markasmethods-perl libposix-strptime-perl libdata-dump-perl mplayer
+ln -s `which xmlstarlet` ~/bin/xml
+```
+The above assumes `~/bin` exists and is in `$PATH`. If not the case you can add the following line to `~/.bashrc`.
+```
+echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
 ```
 
 ## Install mediathek project
@@ -25,9 +30,6 @@ cd ~/src ; wget -qO- https://github.com/sboehringer/mediathek/archive/v1_0.tar.g
 ```
 
 Install into ~/src
-	# assume ~/bin exists and is in $PATH
-	# you may add the following line to ~/.bashrc
-	# export PATH=$HOME/bin:$PATH
 	( cd ~ ; mkdir --parent src MyLibrary/Configs .local/share/applications/mediathek ; ln -s `which xmlstarlet` ~/bin/xml ; cd src ; git clone git://github.com/sboehringer/mediathek.git )
 	# install crontab
 	cd ~/src/mediathek ; cat > crontab.txt <<CRONTAB
