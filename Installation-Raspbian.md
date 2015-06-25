@@ -19,7 +19,7 @@ ln -s `which xmlstarlet` ~/bin/xml
 ```
 The above assumes `~/bin` exists and is in `$PATH`. If not the case you achieve it by the following command.
 ```
-echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
+mkdir ~/bin ; echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
 ```
 
 ## Install mediathek project
