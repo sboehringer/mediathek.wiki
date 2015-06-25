@@ -1,5 +1,7 @@
 # Raspberry Pi installation
 
+## Install dependencies
+
 - Dependencies
   + sqlite
 	sudo aptitude install sqlite3 libclass-dbi-sqlite-perl
@@ -18,6 +20,13 @@
 
 In one go:
 	sudo aptitude install sqlite3 libclass-dbi-sqlite-perl bzip2 xmlstarlet flvstreamer libdbi-perl libdbix-class-schema-loader-perl libmoosex-nonmoose-perl libmoosex-declare-perl libmoosex-markasmethods-perl libposix-strptime-perl libdata-dump-perl mplayer
+
+## Install mediathek project
+
+Get the latest stable version (this assumes you install into directory `~/src`; otherwise adapt pathes below). It is recommended that you create a new user for this project.
+```
+cd ~/src ; wget -qO- https://github.com/sboehringer/mediathek/archive/v1_0.tar.gz | tar xzf - ; mv mediathek-1_0 mediathek
+```
 
 Install into ~/src
 	# assume ~/bin exists and is in $PATH
