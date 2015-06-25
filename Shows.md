@@ -12,6 +12,14 @@ Get both German and French version, get title from show homepage.
 ```
 ./mediathek-worker.pl --addsearch 'channel:ARTE%;title:360%;time:12:25:00' --destination Geo --urlextract '//w:h2[@class="text-thin mb-20"]'
 ```
+Make sure you add the following line to the configuration file:
+```
+{
+	/* other options */
+	tidy-inline-tags = (section,pagemap,dataobject,attribute);
+}
+```
+This declares tags used in the html that are not part of the html standard.
 
 ### Sandmännchen
 
