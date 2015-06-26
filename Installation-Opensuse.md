@@ -1,4 +1,4 @@
-# Raspberry Pi installation
+# OpenSuse 13.2 installation
 
 It is recommended that you create a new user for this project. If you have logged into a shell for the user under which this project is to run you can copy-paste all code boxes below and the program should run.
 
