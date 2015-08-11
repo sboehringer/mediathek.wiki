@@ -2,7 +2,7 @@ The following options are available to `mediathek-worker.pl`
 
 ### `--createdb`: Create database
 
-A `sqlite3` database is created at the location `~/.local/share/applications/mediathek`. Also controllable by [Environment](environment).
+A `sqlite3` database is created at the location `~/.local/share/applications/mediathek`. Also controllable by [environment](Environment).
 
 ### `--config`: Path configuration file
 
