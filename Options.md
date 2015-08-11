@@ -1,5 +1,9 @@
 The following options are available to `mediathek-worker.pl`
 
+### `--createdb`: Create database
+
+A `sqlite3` database is created at the location `~/.local/share/applications/mediathek`. Also controllable by [Environment](environment).
+
 ### `--config`: Path configuration file
 
 `mediathek-worker.pl` uses a configuration file to modify its behavior. By default the location is `~/MyLibrary/Configs/mediathek.cfg`. The command line options `--config path` allows to specify an alternative location.
