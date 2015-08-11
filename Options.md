@@ -11,3 +11,7 @@ A `sqlite3` database is created at the location `~/.local/share/applications/med
 ### `--itemTable`: Search output formatting
 
 When searching with `--search`, information about channel, date and title is displayed in a 80 column format. To change column width and/or display different columns, new formats can be defined in the [configuration file](Configuration File#output-table-formatting). Such a format can be selected with `--itemTable format` for format name `format`.
+
+### `--updatedb`: Update database
+
+Downloads a fresh list of shows and updates the database. The standard installation runs the script daily with this option.
