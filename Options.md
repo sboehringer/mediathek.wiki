@@ -15,3 +15,7 @@ When searching with `--search`, information about channel, date and title is dis
 ### `--updatedb`: Update database
 
 Downloads a fresh list of shows and updates the database. The standard installation runs the script daily with this option.
+
+### `--urlextract xpath-expression`: extract information from show homepage and integrate into filenmae
+
+When downloading a show, the homepage of the show is downloaded as well an xpath-expression is run on the page. To make pages amenable to parsing they are first piped through the `tidy` utility. Parsing is done using `xmlstarlet` ([example](Example)).
