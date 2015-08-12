@@ -8,6 +8,10 @@ A `sqlite3` database is created at the location `~/.local/share/applications/med
 
 `mediathek-worker.pl` uses a configuration file to modify its behavior. By default the location is `~/MyLibrary/Configs/mediathek.cfg`. The command line options `--config path` allows to specify an alternative location.
 
+### `--destination folder`: Specify download folder
+
+Names of downloaded files are auto-generated. This option overwrites the download directory from the configuration.
+
 ### `--itemTable`: Search output formatting
 
 When searching with `--search`, information about channel, date and title is displayed in a 80 column format. To change column width and/or display different columns, new formats can be defined in the [configuration file](Configuration File#output-table-formatting). Such a format can be selected with `--itemTable format` for format name `format`.
