@@ -20,7 +20,11 @@ When searching with `--search`, information about channel, date and title is dis
 
 `search-string` is of the form: `field:value` where several pairs can be combined with `;` like so: `field1:value1;field2:value2;...`. Combined fields are interpreted as and-ing, i.e. all values have to match.
 `field` can be `title`, `topic`, `channel`, `time`, `duration`.
-`title`, `topic`, `channel` are matched with an SQL-like statement, i.e. `%` can be used to wildcard (`%` matches any sequence of zero or more characters). These fields are always matched to the full value, i.e. a substring has to be matched with `%substring%`.
+
+* `value` can be prefixed with `!` for negation.
+* `title`, `topic`, `channel` are matched with an SQL-like statement, i.e. `%` can be used to wildcard (`%` matches any sequence of zero or more characters). These fields are always matched to the full value, i.e. a substring has to be matched with `%substring%`.
+* `duration`  can be prefixed with `>` for greater equal comparison
+* `time` matches time of day in the form `HH:MM:SS`, e.g. `12:15:00` matches shows screening at fifteen over noon.
 
 ### `--updatedb`: Update database
 
