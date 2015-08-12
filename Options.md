@@ -18,7 +18,7 @@ When searching with `--search`, information about channel, date and title is dis
 
 ### `--search search-string`: Search for shows
 
-`search-string` is of the form: `field:value` where several pairs can be combined with `;` like so: `field1:value1;field2:value2;...`. Combined fields are interpreted as and-ing, i.e. all values have to match.
+`search-string` is of the form: `field:value` where several pairs can be combined with `;` like so: `field1:value1;field2:value2;...`. For combined pairs all values have to match.
 `field` can be `title`, `topic`, `channel`, `time`, `duration`.
 
 * `value` can be prefixed with `!` for negation.
