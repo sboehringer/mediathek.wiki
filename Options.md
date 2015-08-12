@@ -10,7 +10,7 @@ A `sqlite3` database is created at the location `~/.local/share/applications/med
 
 ### `--destination folder`: Specify download folder
 
-Names of downloaded files are auto-generated. This option overwrites the download directory from the configuration.
+Names of downloaded files are auto-generated. This specifies the folder within the video library (as specified in the configuration) into which to download.
 
 ### `--itemTable`: Search output formatting
 
