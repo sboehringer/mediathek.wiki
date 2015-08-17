@@ -1,5 +1,9 @@
 The following options are available to `mediathek-worker.pl`
 
+### `--addsearch`: Add a search query to the database
+
+Takes a search query (see `--search`) and stores it in the database. Subsequent calls to `--autofetch` will execute the search and download results. If `--destination` is used that subfolder will be associated with the search. `--addsearch` prints a list with all stored queries after the database operation. Executing `--addsearch` without a search query can be used to list all stored queries.
+
 ### `--createdb`: Create database
 
 A `sqlite3` database is created at the location `~/.local/share/applications/mediathek`. Also controllable by [environment](Environment).
