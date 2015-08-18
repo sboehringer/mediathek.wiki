@@ -4,7 +4,9 @@ The following options are available to `mediathek-worker.pl`
 
 Takes a search query (see `--search`) and stores it in the database. Subsequent calls to `--autofetch` will execute the search and download results. If `--destination` is used that subfolder will be associated with the search. `--addsearch` prints a list with all stored queries after the database operation. Executing `--addsearch` without a search query can be used to list all stored queries.
 
-### `--autofetch`: Execute all queries added with `--addsearch` and download corresponding shows.
+### `--autofetch`: Execute queries and download corresponding shows
+
+Execute all queries added with `--addsearch` and download corresponding shows.
 
 ### `--createdb`: Create database
 
