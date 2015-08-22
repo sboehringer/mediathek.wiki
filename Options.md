@@ -16,6 +16,11 @@ A `sqlite3` database is created at the location `~/.local/share/applications/med
 
 `mediathek-worker.pl` uses a configuration file to modify its behavior. By default the location is `~/MyLibrary/Configs/mediathek.cfg`. The command line options `--config path` allows to specify an alternative location.
 
+### `--deletesearch search-id`: Delete search-query from database.
+
+The `search-id` can be retrieved from the first column printed by `--addsearch`. Call `--addsearch` without argument to get a list of all search queries.
+
+
 ### `--destination folder`: Specify download folder
 
 Names of downloaded files are auto-generated. This specifies the folder within the video library (as specified in the configuration) into which to download.
