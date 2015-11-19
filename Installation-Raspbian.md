@@ -49,8 +49,8 @@ Log into the user that should run the project. Copy-paste the following code (su
 
 ```
 sudo aptitude install sqlite3 libclass-dbi-sqlite-perl bzip2 xmlstarlet flvstreamer libdbi-perl libdbix-class-schema-loader-perl libmoosex-nonmoose-perl libmoosex-declare-perl libmoosex-markasmethods-perl libposix-strptime-perl libdata-dump-perl mplayer
-ln -s `which xmlstarlet` ~/bin/xml
 mkdir ~/bin ; echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
+ln -s `which xmlstarlet` ~/bin/xml
 cd ~ ; mkdir --parent src MyLibrary/Configs .local/share/applications/mediathek
 cd ~/src ; wget -qO- https://github.com/sboehringer/mediathek/archive/v1_0.tar.gz | tar xzf - ; mv mediathek-1_0 mediathek)
 cd ~/src/mediathek ; cat > crontab.txt <<CRONTAB
