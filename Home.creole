@@ -8,6 +8,8 @@ Welcome to the mediathek wiki! Get help on:
 
 = Troubleshooting
 
+**This is the current development version. Youtube scraping has recently been introduced but not yet documented. The stable version is 1.1 available from the releases (without youtube support).**
+
 This package has not been packaged yet and you are responsible for installing software dependencies. The installation has been tested on the following distributions.
 
 * [[Raspbian|Installation/Raspbian]] (as of 2014/04, 2015/04)
