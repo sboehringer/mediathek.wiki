@@ -8,7 +8,7 @@ Welcome to the mediathek wiki! Get help on:
 
 = Troubleshooting
 
-**Cloning will give you the current development version with a slightly different command line interface. Youtube scraping has recently been introduced but not yet documented. The stable version is 1.1 available from the releases (without youtube support).**
+**Cloning will give you the current development version which introduces Youtube scarping. The command line interface has been changed slightly. Youtube scraping will be docuemnted shortly. The last stable version is 1.1 available from the releases (without youtube support) for which the documenation on this wiki applies.**
 
 This package has not been packaged yet and you are responsible for installing software dependencies. The installation has been tested on the following distributions.
 
