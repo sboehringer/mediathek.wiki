@@ -1,0 +1,1 @@
+A `sqlite3` database is created at the location `~/.local/share/applications/mediathek`. Also controllable by 
