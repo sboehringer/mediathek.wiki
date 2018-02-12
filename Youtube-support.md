@@ -1,3 +1,7 @@
 Through the `--type` option, automatic downloads from youtube are supported. `youtube-dl` must be installed for this to work.
 
 In your search use either the youtube channel identifier such as `UCtXKDgv1AVoG88PLl8nGXmw` for google tech talks, or a URL without `youtube.com` such for a playing list. By default channel scraping is non-agressive in that each call to `--autofetch` only downloads 10 Videos.
+
+```
+./mediathek-worker.pl --type youtube --fetch 'channel:UCtXKDgv1AVoG88PLl8nGXmw'
+```
