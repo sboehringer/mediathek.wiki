@@ -6,9 +6,11 @@ Welcome to the mediathek wiki! Get help on:
 * [[Enriching file names|Examples: urlextract]]
 * [[Prepared searches|Shows]]
 
-= Troubleshooting
+= Youtube support
 
-**Cloning will give you the current development version which introduces automatic Youtube channel scraping. The command line interface has been changed slightly. Youtube scraping will be documented shortly. The last stable version is 1.1 available from the releases (without youtube support) for which the documentation on this wiki applies.**
+```mediathek-worker.pl``` now supports a ```--type``` option.
+
+= Troubleshooting
 
 This package has not been packaged yet and you are responsible for installing software dependencies. The installation has been tested on the following distributions.
 
