@@ -8,7 +8,7 @@ Welcome to the mediathek wiki! Get help on:
 
 = Youtube support
 
-```mediathek-worker.pl``` now supports a ```--type``` option.
+`mediathek-worker.pl` now supports a ```--type``` option.
 
 = Troubleshooting
 
