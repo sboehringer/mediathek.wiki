@@ -6,10 +6,6 @@ Welcome to the mediathek wiki! Get help on:
 * [[Enriching file names|Examples: urlextract]]
 * [[Prepared searches|Shows]]
 
-= Youtube support
-
- `mediathek-worker.pl` now supports a `--type` option.
-
 = Troubleshooting
 
 This package has not been packaged yet and you are responsible for installing software dependencies. The installation has been tested on the following distributions.
