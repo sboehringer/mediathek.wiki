@@ -5,3 +5,9 @@ In your search use either the youtube channel identifier such as `UCtXKDgv1AVoG8
 ```
 ./mediathek-worker.pl --type youtube --fetch 'channel:UCtXKDgv1AVoG88PLl8nGXmw'
 ```
+
+Other search tags apply as usual, e.g.
+
+```
+./mediathek-worker.pl --type youtube --fetch 'channel:UCtXKDgv1AVoG88PLl8nGXmw;title:%cloud%'
+```
