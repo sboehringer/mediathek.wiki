@@ -13,9 +13,10 @@ It is recommended that you create a new user for this project. If you have logge
   + Perl DBIx
   + Perl Moose
   + cpanm
+  + youtube-dl
 
 ```
-sudo aptitude install sqlite3 libclass-dbi-sqlite-perl bzip2 xmlstarlet flvstreamer libdbi-perl libdbix-class-schema-loader-perl libmoosex-nonmoose-perl libmoosex-declare-perl libmoosex-markasmethods-perl libposix-strptime-perl libdata-dump-perl mplayer cpanm
+sudo aptitude install sqlite3 libclass-dbi-sqlite-perl bzip2 xmlstarlet flvstreamer libdbi-perl libdbix-class-schema-loader-perl libmoosex-nonmoose-perl libmoosex-declare-perl libmoosex-markasmethods-perl libposix-strptime-perl libdata-dump-perl mplayer cpanm youtube-dl
 ln -s `which xmlstarlet` ~/bin/xml
 ```
 The above assumes `~/bin` exists and is in `$PATH`. If not the case you achieve it by the following command.
