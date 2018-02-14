@@ -5,7 +5,7 @@ It is recommended that you create a new user for this project. If you have logge
 ## Install dependencies
 
 ```
-sudo zypper in bzip2 sqlite3 xmlstarlet flvstreamer mplayer cpanm perl-DBD-SQlite perl-DBI perl-Class-Schema-Loader perl-Data-Dumper-Consise perl-DateTime-Format-Strptime perl-MooseX-NonMoose perl-MooseX-Declare perl-MooseX-MarkAsMethods
+sudo zypper in bzip2 sqlite3 xmlstarlet flvstreamer mplayer cpanm perl-DBD-SQlite perl-DBI perl-Class-Schema-Loader perl-Data-Dumper-Consise perl-DateTime-Format-Strptime perl-MooseX-NonMoose perl-MooseX-Declare perl-MooseX-MarkAsMethods youtube-dl
 ```
 The above assumes `~/bin` exists and is in `$PATH`. If not the case you achieve it by the following command.
 ```
