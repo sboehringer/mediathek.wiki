@@ -39,6 +39,7 @@ Log into the user that should run the project. Copy-paste the following code (su
 
 ```
 sudo zypper in bzip2 sqlite3 xmlstarlet flvstreamer mplayer cpanm perl-DBD-SQlite perl-DBI perl-Class-Schema-Loader perl-Data-Dumper-Consise perl-DateTime-Format-Strptime perl-MooseX-NonMoose perl-MooseX-Declare perl-MooseX-MarkAsMethods youtube-dl
+cpanm DBIx::Class::DynamicSubclass
 mkdir ~/bin ; echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
 cd ~ ; mkdir --parent src MyLibrary/Configs .local/share/applications/mediathek
 cd ~/src ; wget -qO- https://github.com/sboehringer/mediathek/archive/v1_0.tar.gz | tar xzf - ; mv mediathek-1_0 mediathek)
