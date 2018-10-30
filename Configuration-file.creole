@@ -45,7 +45,7 @@ Information for title searches and/or autofetch entries is present in tables. In
 	};
 }
 }}}
-The above entry `wide` will also display the topic field (not done by default) for item search and expands to a wider table of 90 columns (79 default) for both item search and table of active searches.
+The above entry {{{wide}}} will also display the topic field (not done by default) for item search and expands to a wider table of 90 columns (79 default) for both item search and table of active searches.
 
 == Searches
 
