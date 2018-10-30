@@ -32,7 +32,7 @@ Information for title searches and/or autofetch entries is present in tables. In
 			print = ( channel, date, title );
 		};
 		wide = {
-			parameters = { width = 79; };
+			parameters = { width = 90; };
 			columns = {
 				channel = { width = -7; format = "%*s"; };
 				date = { width = 19; format = "%*s"; };
@@ -45,7 +45,7 @@ Information for title searches and/or autofetch entries is present in tables. In
 	};
 }
 }}}
-The above entry will also display the topic field (not done by default) for item search and expands to a wider table of 90 columns (79 default) for both item search and table of active searches.
+The above entry `wide` will also display the topic field (not done by default) for item search and expands to a wider table of 90 columns (79 default) for both item search and table of active searches.
 
 == Searches
 
