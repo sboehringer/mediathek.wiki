@@ -10,8 +10,8 @@ Welcome to the mediathek wiki! Get help on:
 
 This package has not been packaged yet and you are responsible for installing software dependencies. The installation has been tested on the following distributions.
 
-* [[Raspbian|Installation/Raspbian]] (as of 2014/04, 2015/04)
-* [[Opensuse|Installation/Opensuse]] 12.3 - 42.3
+* [[Raspbian|Installation/Raspbian]] (as of 2014/04: jessie, 2015/04, 2018/10: swift)
+* [[Opensuse|Installation/Opensuse]] 12.3 - 42.3, 15.0
 * Please open an issue if you need help
 
 = Suggested Features
