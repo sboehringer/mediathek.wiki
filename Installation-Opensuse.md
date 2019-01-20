@@ -5,7 +5,8 @@ It is recommended that you create a new user for this project. If you have logge
 ## Install dependencies
 
 ```
-sudo zypper in bzip2 sqlite3 xmlstarlet flvstreamer mplayer cpanm perl-DBD-SQlite perl-DBI perl-Class-Schema-Loader perl-Data-Dumper-Consise perl-DateTime-Format-Strptime perl-MooseX-NonMoose perl-MooseX-Declare perl-MooseX-MarkAsMethods youtube-dl
+sudo zypper in bzip2 sqlite3 xmlstarlet flvstreamer mplayer cpanm perl-DBD-SQlite perl-DBI perl-Data-Dumper-Consise perl-DateTime-Format-Strptime perl-MooseX-NonMoose perl-MooseX-Declare perl-MooseX-MarkAsMethods youtube-dl
+cpanm DBIx::Class::Schema::Loader DBIx::Class::DynamicSubclass
 ```
 The above assumes `~/bin` exists and is in `$PATH`. If not the case you achieve it by the following command.
 ```
@@ -38,8 +39,8 @@ crontab -l | cat - crontab.txt | crontab -
 Log into the user that should run the project. Copy-paste the following code (sudo permissions required). After that `cd ~/src/mediathek` to use the project.
 
 ```
-sudo zypper in bzip2 sqlite3 xmlstarlet flvstreamer mplayer cpanm perl-DBD-SQlite perl-DBI perl-Class-Schema-Loader perl-Data-Dumper-Consise perl-DateTime-Format-Strptime perl-MooseX-NonMoose perl-MooseX-Declare perl-MooseX-MarkAsMethods youtube-dl
-cpanm DBIx::Class::DynamicSubclass
+sudo zypper in bzip2 sqlite3 xmlstarlet flvstreamer mplayer cpanm perl-DBD-SQlite perl-DBI perl-Data-Dumper-Consise perl-DateTime-Format-Strptime perl-MooseX-NonMoose perl-MooseX-Declare perl-MooseX-MarkAsMethods youtube-dl
+cpanm DBIx::Class::Schema::Loader DBIx::Class::DynamicSubclass
 mkdir ~/bin ; echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
 cd ~ ; mkdir --parent src MyLibrary/Configs .local/share/applications/mediathek
 cd ~/src ; wget -qO- https://github.com/sboehringer/mediathek/archive/v1_0.tar.gz | tar xzf - ; mv mediathek-1_0 mediathek)
