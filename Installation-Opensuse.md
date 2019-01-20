@@ -1,4 +1,4 @@
-# OpenSuse 13.2, 42.1, 42.2, 42.3 installation
+# OpenSuse 13.2, 42.1, 42.2, 42.3, 15.0 installation
 
 It is recommended that you create a new user for this project. If you have logged into a shell for the user under which this project is to run you can copy-paste all code boxes below and the program should run.
 
