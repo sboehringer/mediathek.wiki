@@ -1,10 +1,18 @@
 ==== Fetch by time
 ```
-mediathek-worker.pl --addsearch 'channel:ARD;title:%Sandm%nnchen%;time:17:55:00' --destination Sandmännchen
+./mediathek-worker.pl --addsearch 'channel:ARD;title:%Sandm%nnchen%;time:17:55:00' --destination Sandmännchen
 ```
 
 
 ==== Negation
 ```
-mediathek-worker.pl --search 'channel:ARD;topic:%Tatort%;title:!%Hörfassung%'
+./mediathek-worker.pl --search 'channel:ARD;topic:%Tatort%;title:!%Hörfassung%'
+```
+
+==== Use a proxy
+
+A proxy can be speicified via the `--fetchParameters` option. The syntax from `youtube-dl` is used [`man youtube-dl`].
+
+```
+./mediathek-worker.pl --addsearch 'topic:%Babylon%;title:Folge%;title:!%fassung%' --Nfetch 1 --fetchParameters 'proxy=socks5://localhost:60247;'
 ```
