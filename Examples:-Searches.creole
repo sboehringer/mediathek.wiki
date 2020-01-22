@@ -11,7 +11,7 @@
 
 ==== Use a proxy
 
-A proxy can be speicified via the `--fetchParameters` option. The syntax from `youtube-dl` is used [`man youtube-dl`].
+A proxy can be specified via the `--fetchParameters` option. The syntax from `youtube-dl` is used [`man youtube-dl`].
 
 ```
 ./mediathek-worker.pl --addsearch 'topic:%Babylon%;title:Folge%;title:!%fassung%' --Nfetch 1 --fetchParameters 'proxy=socks5://localhost:60247;'
